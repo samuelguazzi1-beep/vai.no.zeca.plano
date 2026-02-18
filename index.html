@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Vai no Zeca</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>💈 Vai no Zeca</h1>
+  <p>Plano Mensal de Corte</p>
+</header>
+
+<main class="container">
+
+  <section>
+    <h2>Escolha seu Plano</h2>
+
+    <div class="planos">
+
+      <div class="plano" onclick="selecionarPlano(this,'Corte Simples',110)">
+        <h3>Corte Simples</h3>
+        <span>R$ 110,00</span>
+      </div>
+
+      <div class="plano" onclick="selecionarPlano(this,'Corte + Sobrancelha',115)">
+        <h3>Corte + Sobrancelha</h3>
+        <span>R$ 115,00</span>
+      </div>
+
+      <div class="plano" onclick="selecionarPlano(this,'Corte + Barba',120)">
+        <h3>Corte + Barba</h3>
+        <span>R$ 120,00</span>
+      </div>
+
+      <div class="plano destaque" onclick="selecionarPlano(this,'Corte Completo',130)">
+        <h3>Corte Completo</h3>
+        <span>R$ 130,00</span>
+      </div>
+
+    </div>
+
+    <p id="planoEscolhido"></p>
+  </section>
+
+
+  <section>
+    <h2>Pagamento via PIX</h2>
+
+    <div class="pix">
+
+      <p>Chave PIX:</p>
+
+      <input 
+        type="text" 
+        id="pixKey" 
+        value="2a661ccd-5f7c-4b69-b057-4b72fbf79017" 
+        readonly>
+
+      <button onclick="copiarPix()">Copiar Chave</button>
+
+      <p id="valorPix"></p>
+
+    </div>
+  </section>
+
+
+  <section>
+    <h2>Vencimento do Plano</h2>
+
+    <div class="vencimento">
+
+      <label>Data do Pagamento:</label>
+
+      <input type="date" id="dataInicio">
+
+      <button onclick="gerarVencimento()">Gerar Vencimento</button>
+
+      <p id="saida"></p>
+
+    </div>
+  </section>
+
+
+  <section>
+    <h2>Enviar Comprovante</h2>
+
+    <a 
+      id="botaoWhats"
+      class="whats"
+      href="https://wa.me/5532998697240"
+      target="_blank">
+
+      📲 Enviar no WhatsApp
+
+    </a>
+
+  </section>
+
+</main>
+
+<footer>
+  © 2026 - Vai no Zeca 💈
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

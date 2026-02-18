@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+header {
+  background: black;
+  padding: 30px;
+  text-align: center;
+}
+
+header h1 {
+  color: gold;
+  font-size: 38px;
+}
+
+header p {
+  color: #ccc;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin: 30px 0;
+  color: gold;
+}
+
+.planos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.plano {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.plano:hover {
+  transform: scale(1.05);
+}
+
+.plano h3 {
+  margin-bottom: 10px;
+}
+
+.plano span {
+  font-size: 20px;
+  color: gold;
+}
+
+.destaque {
+  border: 2px solid gold;
+}
+
+.pix,
+.vencimento {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.pix input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  background: gold;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e0c000;
+}
+
+.vencimento input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  margin: 10px;
+}
+
+#saida {
+  margin-top: 15px;
+  font-size: 18px;
+  color: lightgreen;
+}
+
+.whats {
+  display: block;
+  background: #25d366;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.whats:hover {
+  background: #1fb859;
+}
+
+footer {
+  background: black;
+  text-align: center;
+  padding: 15px;
+  color: #aaa;
+  margin-top: 40px;
+} .plano {
+  cursor: pointer;
+}
+
+.plano.selecionado {
+  border: 3px solid lime;
+  background: #222;
+} .plano {
+  cursor: pointer;
+}
+
+.plano.selecionado {
+  border: 3px solid lime;
+}
+
+
